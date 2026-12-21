@@ -19,7 +19,7 @@ export const report = {
   response: { median: '8 ч 40 мин', within15Minutes: 6, within3WorkingHours: 34, automaticFirst: 65 },
   funnel: {
     base: 100,
-    stages: ['Входящий поток', 'Начали диалог', 'Заказ или первый платёж', 'Полная оплата за 14 дней'],
+    stages: ['Входящий поток', 'Начали диалог', 'Оформили заказ или внесли деньги', 'Полная оплата за 14 дней'],
     warm: { label: 'Тёплые контакты', values: [64, 18, 7] },
     hot: { label: 'Горячие заявки', values: [82, 61, 43] },
   },

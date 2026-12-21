@@ -71,7 +71,7 @@ export function VolumeSection({ monthIndex, onMonthChange }: VolumeSectionProps)
 
         <aside className="panel peak-panel" aria-labelledby="peak-title">
           <div className="panel-heading">
-            <div><h3 id="peak-title">Дни запуска</h3><p>Новые тёплые контакты в день</p></div>
+            <div><h3 id="peak-title">Дни запуска</h3><p>Новые контакты в день</p></div>
             <span className="icon-tile"><TrendingUp size={21} aria-hidden="true" /></span>
           </div>
           <dl className="peak-list">
