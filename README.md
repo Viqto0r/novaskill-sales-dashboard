@@ -4,7 +4,7 @@
 
 Рекомендация — провести пилот на вечернем потоке и горячих заявках. Для обычной нагрузки потребуется минимум 7 менеджеров в смене. При графике 5/2 базовый штат составит 10 сотрудников, а ориентир с резервом — 12–13. На запусках стоит сохранить возможность усиления подрядчиком.
 
-[Открыть отчёт](https://novaskill-sales-report.mildsnail9.chatgpt.site/) · [Скачать исходный код](https://novaskill-sales-report.mildsnail9.chatgpt.site/novaskill-source.zip)
+[Открыть отчёт](https://viqto0r.github.io/novaskill-sales-dashboard/) · [Исходный код на GitHub](https://github.com/Viqto0r/novaskill-sales-dashboard)
 
 ## Запуск
 
